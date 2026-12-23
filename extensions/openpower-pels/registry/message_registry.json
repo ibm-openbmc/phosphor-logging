@@ -8106,6 +8106,74 @@
                 "Description": "FSI failure during concurrent maintenance",
                 "Message": "FSI failure during concurrent maintenance"
             }
+        },
+        {
+            "Name": "com.ibm.ConcurrentMaintenance.Error.VPDDeleteFailure",
+            "Subsystem": "bmc_firmware",
+            "ComponentID": "0xF700",
+            "Severity": "unrecoverable",
+            "ActionFlags": ["report"],
+
+            "SRC": {
+                "ReasonCode": "0xF702",
+                "Words6To9": {}
+            },
+
+            "Documentation": {
+                "Description": "FRU VPD deletion failure during concurrent maintenance",
+                "Message": "The VPD deletion of the FRU failed during concurrent maintenance remove operation"
+            }
+        },
+        {
+            "Name": "com.ibm.ConcurrentMaintenance.Error.VPDCollectionFailure",
+            "Subsystem": "bmc_firmware",
+            "ComponentID": "0xF700",
+            "Severity": "unrecoverable",
+            "ActionFlags": ["report"],
+
+            "SRC": {
+                "ReasonCode": "0xF703",
+                "Words6To9": {}
+            },
+
+            "Documentation": {
+                "Description": "FRU VPD collection failure during concurrent maintenance",
+                "Message": "The VPD collection of the FRU failed during concurrent maintenance add operation"
+            }
+        },
+        {
+            "Name": "com.ibm.ConcurrentMaintenance.Error.RedundancyDisableFailure",
+            "Subsystem": "bmc_firmware",
+            "ComponentID": "0xF700",
+            "Severity": "unrecoverable",
+            "ActionFlags": ["report"],
+
+            "SRC": {
+                "ReasonCode": "0xF704",
+                "Words6To9": {}
+            },
+
+            "Documentation": {
+                "Description": "Failure to disable redundancy during concurrent maintenance",
+                "Message": "BMC failed to disable redundancy during the concurrent maintenance operation"
+            }
+        },
+        {
+            "Name": "com.ibm.ConcurrentMaintenance.Error.ResetLineHoldFailure",
+            "Subsystem": "bmc_firmware",
+            "ComponentID": "0xF700",
+            "Severity": "unrecoverable",
+            "ActionFlags": ["report"],
+
+            "SRC": {
+                "ReasonCode": "0xF705",
+                "Words6To9": {}
+            },
+
+            "Documentation": {
+                "Description": "Failure when attempting to hold the reset line during concurrent maintenance",
+                "Message": "BMC failed to hold the reset line during the concurrent maintenance operation"
+            }
         }
     ]
 }
